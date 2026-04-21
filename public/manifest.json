@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "WhatIsPoint.xyz",
+  "short_name": "whatispoint",
+  "version": "0.1.2",
+  "description": "Get the main insight from an article using GPT",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["inject.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "extension.html"
+  }
+}
